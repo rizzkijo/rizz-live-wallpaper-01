@@ -26,17 +26,17 @@ function App() {
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1, repeat: Infinity, repeatType: "loop", repeatDelay: 15 }}
-        viewport={{ once: false }}
+        transition={{ duration: 1 }}
+        viewport={{ once: true }}
         className="flex flex-col rubik-dirt-regular"
       >
-        <h6 className="text-[1.5rem] uppercase leading-normal">Good Evening,</h6>
-        <h1 className="text-[8.6rem] uppercase leading-[1]">{name}!</h1>
+        <h6 className="text-[1.5rem] uppercase leading-normal">Hello,</h6>
+        <h1 className="text-[8.6rem] uppercase leading-none">{name}!</h1>
       </motion.div>
       <TypewriterText
         text={`Let's Make Something Awesome Today`}
-        duration={2000}
-        delayLoop={15000}
+        duration={2500}
+        delayLoop={10000}
         tag="p"
         className="cal-sans-regular text-[2rem] text-center"
         caretClassName="text-green-500 font-bold"
